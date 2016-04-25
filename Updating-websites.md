@@ -2,7 +2,7 @@ Updating the CAA / Anime Destiny websites is a fairly straightforward process.
 
 * This guide assumes you are familiar with [git](https://rogerdudler.github.io/git-guide/).  Please read the linked guide if you are not familiar.
 
-* Generate an ssh keypair and send the public key to the current webmaster.  Ask your webmaster if you need help with this.
+* Generate an ssh keypair and send the public key to the current [webmaster](Webmasters).  Ask your webmaster if you need help with this.
 
 * Clone the website you wish to work on and add the live remote
 ```
