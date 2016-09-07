@@ -9,6 +9,7 @@ Updating the CAA / Anime Destiny websites is a fairly straightforward process.
 git clone https://github.com/calanimagealpha/calanimagealpha.com
 cd calanimagealpha.com
 git remote add live ssh://git@calanimagealpha.com:/srv/www/calanimagealpha.com
+git remote add staging ssh://git@calanimagealpha.com:/srv/www/staging.calanimagealpha.com
 # make sure to leave the username as git
 # for AD website, change calanimagealpha.com to calanimedestiny.com
 ```
