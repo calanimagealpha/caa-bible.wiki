@@ -11,7 +11,9 @@ cd calanimagealpha.com
 git remote add live ssh://git@calanimagealpha.com:/srv/www/calanimagealpha.com
 git remote add staging ssh://git@calanimagealpha.com:/srv/www/staging.calanimagealpha.com
 # make sure to leave the username as git
-# for AD website, change calanimagealpha.com to calanimedestiny.com
+# for AD website, change calanimagealpha.com to calanimedestiny.com:
+git remote add live ssh://git@calanimagealpha.com:/srv/www/calanimedestiny.com
+git remote add staging ssh://git@calanimagealpha.com:/srv/www/staging.calanimedestiny.com
 ```
 * Make some changes and commit them
 
