@@ -28,5 +28,6 @@ After Game Night, update Konshuu on the website.
 1. Download the finalized pdf of Volume __, Issue __. Name it whatever the issue # is. For instance, Volume 50 Issue 1's pdf should be 1.pdf.
 2. Place the pdf in the respective Volume folder. If the volume folder has not been created, create it.
 3. Go to calanimagealpha.com/konshuu/index.html
-4. There will be a comment titled "Add NEW Konshuu Here!". Add this line of code, where the volume # and issue # are given as examples: <button onclick="renderPdf(this, '46/1.pdf')">Volume 46 Issue 1</button>
+4. There will be a comment titled "Add NEW Konshuu Here!". Add this line of code, where the volume # and issue # are given as examples: 
+    <button onclick="renderPdf(this, '46/1.pdf')">Volume 46 Issue 1</button>
 Change the volume # and issue # to fit your situation. ex: for Volume 50, Issue 1, it will be '50/1.pdf' and Volume 50 Issue 1
