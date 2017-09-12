@@ -30,8 +30,11 @@ After Game Night, update Konshuu on the website.
 3. Go to calanimagealpha.com/konshuu/index.html
 4. There will be a comment titled "Add NEW Konshuu Here!". Add this line of code, where the volume # and issue # are given as examples: `<button onclick="renderPdf(this, '46/1.pdf')">Volume 46 Issue 1</button>`
 5. Push your changes and check https://calanimagealpha.com/konshuu/ if it worked.
-`git push origin master
-git push live master`
+```
+git push origin master
+git push live master
+```
+
 
 
 Change the volume # and issue # to fit your situation. ex: for Volume 50, Issue 1, it will be '50/1.pdf' and Volume 50 Issue 1
