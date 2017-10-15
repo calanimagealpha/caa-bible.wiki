@@ -1,5 +1,6 @@
-Current webmaster: [Connor Worley](mailto:connorbworley@gmail.com)
+Current webmaster: Alex Zhang?
 
 Previous webmasters:
+* Connor Worley
 * Kenny Do
 * ???
